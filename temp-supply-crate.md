@@ -71,6 +71,41 @@ Medic Bag (its an RHS OPFOR item under backpacks, easily distinguished, a slung-
 2 Epi
 2 Morphine
 2 Splint
-(those are all in addition to basic medical kit everyone has)```
+(those are all in addition to basic medical kit everyone has)
+```
+
+https://docs.google.com/spreadsheets/d/1q7i3OQS3EJPadF5s4gm_EQ3B2q5lYLKrc5ewFbu9SQ4/edit#gid=201511189
+
+```ScarletPigs Standard Radio Frequencies, taken from the Field Book which is no longer linked.
+SP Standard Radio Frequencies
+
+Short Range Channels
+FREQ 	Network
+80.1	TacNet 1
+81.1	TacNet 2
+82.1	TacNet 3
+90.1	SquadNet 1
+100.1	SquadNet 2
+110.1	SquadNet 3
+120.1	SquadNet 4
+130.1	SquadNet 5
+140.1	SquadNet 6
+240.8	VehicleNet 1
+250.8	VehicleNet 2
+260.8	VehicleNet 3
+433.7	MedicNet 1
+443.7	MedicNet 2
+
+Long Range Channels
+FREQ	Network
+40		CompanyNet
+41		PlatoonNet 1
+42		PlatoonNet 2
+43		PlatoonNet 3
+50		SupportNet
+60		AirNet
+70		BoomNet
+```
+
 
 
