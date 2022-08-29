@@ -1,5 +1,3 @@
-# Mission making resources
-
 Here is a collection of useful guides, compositions, loadouts, scripts and everything else mission makers might find interesting.
 If you have any questions the best place to ask is in the mission-maker channel on discord, if you don't have access and would like to make a mission for the unit just ask! We are all happy to help you get going.
 
@@ -11,9 +9,10 @@ The Mission Making Handbook is a great resource for aspiring mission makers and 
 
 Some things regarding QA and loadouts might be slightly outdated.
 
+## Modpack
+The current recommended modpack for mission makers can be found here:
 
-## Useful scripts and snippets
-
+[Mission maker modpack](https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/main/Modlists/ScarletPigs_MM_220827.html)
 
 ## Recommended loadouts
 These are mostly similar the handbook above but with minor tweaks. Still, read through the guide for how to think when tweaking the loadouts.
@@ -86,4 +85,84 @@ Wirecutter
 2+ M112 demolition blocks (single or 4x)
 ```
 
-### Compositions
+## Scripts and snippets
+Here are some useful scripts or snippets that you might want to use in your mission
+
+### PBO Manager
+The PBO manager can be used to open PBO files so you can edit them or see how things are done.
+[PBO Manager](https://github.com/winseros/pboman3)
+
+***
+
+### Official Bohemia Interactive Wiki
+The Official Bohemia Interactive Wiki contains all the available scripting commands and useful info on how to use them.
+[Bohemia Interactive Wiki](https://community.bistudio.com/wiki/Category:Arma_3:_Editing)
+
+***
+
+### TFAR - Restore radio channels after respawn
+**onPlayerKilled.sqf**
+```sqf
+//default onPlayerKilled params, not needed for TFAR specifically.
+params ["_player", "_killer"];
+
+//check if we have short wave radio equipped, if so get the current settings.
+if (call TFAR_fnc_haveSWRadio) then 
+{
+    private _swSettings = (call TFAR_fnc_activeSwRadio) call TFAR_fnc_getSwSettings;
+    localNamespace setVariable ["tfar_sw_settings", _swSettings]; 
+}
+else 
+{
+    localNamespace setVariable ["tfar_sw_settings", nil];
+};
+
+//check if we have long range radio equipped, if so get the current settings.
+if (call TFAR_fnc_haveLRRadio) then 
+{
+    private _lrSettings = (call TFAR_fnc_activeLrRadio) call TFAR_fnc_getLrSettings;
+    localNamespace setVariable ["tfar_lr_settings", _lrSettings]; 
+}
+else 
+{
+    localNamespace setVariable ["tfar_lr_settings", nil];
+};
+```
+**onPlayerRespawn.sqf**
+```sqf
+//default onPlayerRespawn params, only _newUnit needed for TFAR specifically.
+params ["_newUnit", "_oldUnit", "_respawn", "_respawnDelay"];
+
+["save_tfar_settings", "OnRadiosReceived", 
+{
+
+    private _swSettings = localNamespace getVariable ["tfar_sw_settings", -1];
+    if (typeName _swSettings == "ARRAY") then 
+    {
+        [(call TFAR_fnc_activeSwRadio), _swSettings] call TFAR_fnc_setSwSettings;
+    };
+
+    private _lrSettings = localNamespace getVariable ["tfar_lr_settings", -1];
+    if (typeName _lrSettings == "ARRAY") then 
+    {
+        [(call TFAR_fnc_activeLrRadio), _lrSettings] call TFAR_fnc_setLrSettings;
+    };
+    
+},
+_newUnit] call TFAR_fnc_addEventHandler;
+```
+
+***
+
+### Resupply Script
+A small script to help handle resupply for when it is controlled by players.
+
+[Instructions and download link](https://docs.google.com/document/d/1tj0p2Fa1FmIzTCCcbb0EwKMRtWLleTzpBWLAgNwSg2k)
+
+***
+
+## Compositions
+
+## Other resources
+Stuff that don't fit in the other categories.
+
