@@ -1,6 +1,6 @@
 # The Scarlet Pigs
 * [For players][home]
-* [Mission maker resources][techdocs]
+* [Mission maker resources][missionmaker]
 
 [home]: https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[missionmaker]: https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources
