@@ -9,4 +9,4 @@ We have 2 different modpacks, one for owners of the Western Sahara DLC and one f
 
 > Click the link and press "Raw" to view the file, then right click anywhere and choose "Save as.." to download.
 
-Import the downloaded file to your Arma launcher under "Mods" to automatically subscribe to all the required mods on steam workshop.
+> Import the downloaded file to your Arma launcher under "Mods" to automatically subscribe to all the required mods on steam workshop.
