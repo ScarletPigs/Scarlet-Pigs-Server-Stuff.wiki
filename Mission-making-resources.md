@@ -186,15 +186,35 @@ To give a modpack you make a preset name add this to the .htmlnext to the other 
 
 ***
 
-
-
+```diff
+- Anything from Compositions we can cut?
+```
 ## Compositions
+[Premade Loadouts](https://docs.google.com/spreadsheets/d/1wxcHPK7jVG2F73Z3j5XtEGx6GHoC0pOswD8sOj9GGEA)
+
+[Scarlet Pigs' ARMA 3 Kit Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=2390153719)
+
+[ScarletPigs_OPFOR_Militia](https://steamcommunity.com/sharedfiles/filedetails/?id=2362202278)
+
+[ScarletPigs_MX-Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=2332138171)
+
+[ScarletPigs_OPFOR_TAF](https://steamcommunity.com/sharedfiles/filedetails/?id=2442501431)
+
+[ScarletPigs_OPFOR_IAF](https://steamcommunity.com/sharedfiles/filedetails/?id=2445234242)
+
+[ScarletPigs_OPFOR_IAF_Para](https://steamcommunity.com/sharedfiles/filedetails/?id=2445367969)
+
+[ScarletPigs_OPFOR_Knockoff_PLA](https://steamcommunity.com/sharedfiles/filedetails/?id=2447720390)
+
+[ScarletPigs_OPFOR_Knockoff_PLA_SOF](https://steamcommunity.com/sharedfiles/filedetails/?id=2448331142)
 
 ## Other resources
 Stuff that don't fit in the other categories.
 ```diff
 - Anything from Other resources we can cut?
 ```
+[Arma Ordinance Specs](https://docs.google.com/spreadsheets/d/1q7i3OQS3EJPadF5s4gm_EQ3B2q5lYLKrc5ewFbu9SQ4)
+
 [Arma3 Scripts for Triggers](https://docs.google.com/document/d/1p8zNYG69UswdpHv-koBkOboYzB6Twe1e6UgeLC4OZDg)
 
 [Arma Scripts and Tricks Collection](https://docs.google.com/document/d/13aXmFJuR7T4Hk_NlQYTa-lREAirVP_kcSvgl2lYH8AU)
