@@ -342,6 +342,8 @@ Stuff that don't fit in the other categories.
 ```
 [Arma Ordinance Specs](https://docs.google.com/spreadsheets/d/1q7i3OQS3EJPadF5s4gm_EQ3B2q5lYLKrc5ewFbu9SQ4)
 
+[Arma3 ORBAT Icons](https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/ab08d0fa5a13c58af5b841df057d7fef596bd5de/Mission%20Making%20Resources/ARMA_III_ORBAT_ICONS.psd)
+
 [Arma3 Scripts for Triggers](https://docs.google.com/document/d/1p8zNYG69UswdpHv-koBkOboYzB6Twe1e6UgeLC4OZDg)
 
 [Arma Scripts and Tricks Collection](https://docs.google.com/document/d/13aXmFJuR7T4Hk_NlQYTa-lREAirVP_kcSvgl2lYH8AU)
