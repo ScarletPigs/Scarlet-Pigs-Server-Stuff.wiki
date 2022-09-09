@@ -17,6 +17,23 @@ The current recommended modpack for mission makers can be found here:
 
 [Mission maker modpack](https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/main/Modlists/ScarletPigs_MM_220827.html)
 
+## Unit structure
+
+### Standard names
+We recommend that you follow one of our standard naming schemes for your mission
+
+![](https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/ab08d0fa5a13c58af5b841df057d7fef596bd5de/Mission%20Making%20Resources/op_naming2x.png)
+
+### OP Announcement
+
+If you want to make a fancy OP Announcement like this you can find the .psd file here:
+
+[OP_ASSGTS_V2_TEMPLATE.psd](https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/ab08d0fa5a13c58af5b841df057d7fef596bd5de/Mission%20Making%20Resources/OP_ASSGTS_V2_TEMPLATE.psd)
+
+[Required_font_RAJDHANI.rar](https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/ab08d0fa5a13c58af5b841df057d7fef596bd5de/Mission%20Making%20Resources/Required_font_RAJDHANI.rar)
+
+<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/ab08d0fa5a13c58af5b841df057d7fef596bd5de/Mission%20Making%20Resources/OP_ASSGTS_V2_TEMPLATE.png" width="600">
+
 ## Recommended loadouts
 These are mostly similar the handbook above but with minor tweaks. Still, read through the guide for how to think when tweaking the loadouts.
 
