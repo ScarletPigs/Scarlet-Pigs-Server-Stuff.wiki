@@ -9,6 +9,9 @@ The Mission Making Handbook is a great resource for aspiring mission makers and 
 
 Some things regarding QA and loadouts might be slightly outdated.
 
+[Mission Maker Checklist](https://docs.google.com/spreadsheets/d/15cjUwE39minSKfE1usNcS9tOhGQkoM_mnGqWnqaJSWo)
+
+
 ## Modpack
 The current recommended modpack for mission makers can be found here:
 
@@ -101,7 +104,10 @@ The Official Bohemia Interactive Wiki contains all the available scripting comma
 ***
 
 ### TFAR - Restore radio channels after respawn
-**onPlayerKilled.sqf**
+Simply add the 2 scripts below.
+<details>
+  <summary>onPlayerKilled.sqf</summary>
+
 ```sqf
 //default onPlayerKilled params, not needed for TFAR specifically.
 params ["_player", "_killer"];
@@ -128,7 +134,11 @@ else
     localNamespace setVariable ["tfar_lr_settings", nil];
 };
 ```
-**onPlayerRespawn.sqf**
+</details>
+
+<details>
+  <summary>onPlayerRespawn.sqf</summary>
+
 ```sqf
 //default onPlayerRespawn params, only _newUnit needed for TFAR specifically.
 params ["_newUnit", "_oldUnit", "_respawn", "_respawnDelay"];
@@ -151,6 +161,7 @@ params ["_newUnit", "_oldUnit", "_respawn", "_respawnDelay"];
 },
 _newUnit] call TFAR_fnc_addEventHandler;
 ```
+</details>
 
 ***
 
@@ -161,8 +172,39 @@ A small script to help handle resupply for when it is controlled by players.
 
 ***
 
+### Name a Modpack
+To give a modpack you make a preset name add this to the .htmlnext to the other meta tags.
+```html
+<meta name="arma:PresetName" content="preset name" />
+```
+
+### Various scripts
+[A github with various scripts](https://github.com/specop0/arma_scripts)
+```diff
+- Is this useful?
+```
+
+***
+
+
+
 ## Compositions
 
 ## Other resources
 Stuff that don't fit in the other categories.
+```diff
+- Anything from Other resources we can cut?
+```
+[Arma3 Scripts for Triggers](https://docs.google.com/document/d/1p8zNYG69UswdpHv-koBkOboYzB6Twe1e6UgeLC4OZDg)
+
+[Arma Scripts and Tricks Collection](https://docs.google.com/document/d/13aXmFJuR7T4Hk_NlQYTa-lREAirVP_kcSvgl2lYH8AU)
+
+[Unit Organization & Equipment](https://www.battleorder.org/military-organization)
+
+[Zeus Mission Generator](http://zeusmissiongen.com/#)
+
+
+
+
+
 
