@@ -178,13 +178,123 @@ To give a modpack you make a preset name add this to the .htmlnext to the other 
 <meta name="arma:PresetName" content="preset name" />
 ```
 
+***
+
+### Spawning units with triggers and LAMBS waypoints
+<details>
+  <summary>View instructions</summary>
+
+Updated for LAMBS 2.5
+
+Place a Composition, e.g. a CSAT Fire Team.
+Right-click on the group -> Log -> Log Classes as String to Clipboard.
+Paste this into a text file. 
+Note that the Log will not have any duplicates; if a group has 2 Riflemen with the same Class name, that Class name will only appear once in the String. You'll have to manually add the duplicates.
+After that is done, you can delete the Composition you placed.
+
+Place an empty marker, give it the Variable Name: rush_1
+This is where the group's waypoint will be.
+
+Place a trigger, give it the Variable Name: tr_grp_1
+This is where the group will spawn.
+Choose a Condition (or script one). E.g. use an area trigger with player side not present.
+! Set it to Server Only !
+In the On Activation field, paste these lines:
+
+_grp1 = [getPos tr_grp_1, east, []] call BIS_fnc_spawnGroup;
+_grp1 setSpeedMode "NORMAL";
+_grp1 setFormation "STAG COLUMN";
+_grp1 setVariable ["lambs_danger_dangerFormation","VEE"];
+[_grp1, 1000, 15, [], getMarkerPos "rush_1"] spawn lambs_wp_fnc_taskRush;
+
+_grp1 is the name of the group that is spawned.
+east is the side the group belongs to.
+NORMAL is the unit's movement speed.
+STAG COLUMN is the unit's initial formation (staggered column). See the BI Wiki for the names of the other formations.
+VEE is the formation the unit changes to when it makes enemy contact and the group leader is active.
+1000 is the radius for the Rush waypoint.
+
+Copy & paste the String from the text file into the empty brackets [].
+The field should now look like this:
+
+_grp1 = [getPos tr_grp_1, east, ["O_Soldier_TL_F", "O_Soldier_AR_F", "O_Soldier_GL_F", "O_Soldier_LAT_F"]] call BIS_fnc_spawnGroup;
+_grp1 setSpeedMode "NORMAL";
+_grp1 setFormation "STAG COLUMN";
+_grp1 setVariable ["lambs_danger_dangerFormation","VEE"];
+[_grp1, 1000, 15, [], getmarkerPos "rush_1"] spawn lambs_wp_fnc_taskRush;
+
+For the next group you'd like to spawn, select the trigger and the empty markers you placed, and copy & paste them. You'll note that the numbers in their Variable Names each increase by 1. This will help you keep track which trigger belongs to which group and waypoint. However, you need to change the group numbers and marker names in the In Activation field manually.
+Also, for reinforcement waves or when spawning multiple groups, set different timers to even out the CPU load for the server when new groups are spawned.
+
+Wiki pages:
+https://community.bistudio.com/wiki/BIS_fnc_spawnGroup
+https://community.bistudio.com/wiki/2D_Editor:_Waypoints#Formation
+https://community.bistudio.com/wiki/setSpeedMode
+https://community.bistudio.com/wiki/setFormation
+https://community.bistudio.com/wiki/getPos
+https://community.bistudio.com/wiki/getMarkerPos
+https://github.com/nk3nny/LambsDanger/wiki/variables
+https://github.com/nk3nny/LambsDanger/wiki/waypoints
+
+
+LAMBS Tasks listed below should work according to the LAMBS Wiki. Check for errors though, I had issues with one waypoint type pre-2.5 but can't remember which one. Also, local testing won't work properly as the AI show weird behavior in LAN (e.g. constantly shooting flares, walking slowly or just standing still). 
+
+Task Rush (1000 m)
+[_grp1, 1000, 15, [], getMarkerPos "rush_1"] spawn lambs_wp_fnc_taskRush;
+
+Task Hunt (1000 m)
+[_grp1, 1000, 15, [], getMarkerPos "hunt_1"] spawn lambs_wp_fnc_taskHunt;
+
+Task Assault
+[_grp1, getMarkerPos "asslt_1"] spawn lambs_wp_fnc_taskAssault;
+
+Task Garrison (50 m)
+[_grp1, getMarkerPos "gar_1", 50] call lambs_wp_fnc_taskGarrison;
+
+Task Garrison (50 m) with teleport, sort by height, exit on hit options
+[_grp1, getMarkerPos "gar_1", 50, [], true, true, 0] call lambs_wp_fnc_taskGarrison;
+
+Task CQB (100 m)
+[_grp1, getMarkerPos "cqb_1", 100] spawn lambs_wp_fnc_taskCQB;
+
+Task Patrol (500 m)
+[_grp1, getMarkerPos "pat_1", 500] call lambs_wp_fnc_taskPatrol;
+
+Task Patrol (500 m) with 8 waypoints and dynamic patrol pattern
+[_grp1, getMarkerPos "pat_1", 500, 8, [], true] call lambs_wp_fnc_taskPatrol;
+
+Task Creep (500 m)
+[_grp1, 500, 15, [], getMarkerPos "creep_1"] spawn lambs_wp_fnc_taskCreep;
+
+
+Code for non-LAMBS waypoints:
+_wpg1 = _grp1 addWaypoint [(getMarkerPos "sen_1"), 0];
+_wpg1 setWaypointType "SENTRY";
+_wpg1 setWaypointSpeed "LIMITED";
+
+Wiki pages:
+https://community.bistudio.com/wiki/addWaypoint
+https://community.bistudio.com/wiki/Waypoints
+https://community.bistudio.com/wiki/setWaypointType
+https://community.bistudio.com/wiki/setWaypointSpeed
+
+
+Code for spawning crewed vehicles, using the trigger tr_qrf_1 and empty marker hunt_qrf_1, for the RHS AH-1Z helicopter as a GREFOR unit:
+_grp_qrf1 = [getPos tr_qrf_1, 180, "RHS_AH1Z_wd", independent] call BIS_fnc_spawnVehicle;
+[_grp_qrf1, 1000, 0, nil, getMarkerPos "hunt_qrf_1"] spawn lambs_wp_fnc_taskHunt;
+
+Wiki page:
+https://community.bistudio.com/wiki/BIS_fnc_spawnVehicle
+
+</details>
+
+***
+
 ### Various scripts
 [A github with various scripts](https://github.com/specop0/arma_scripts)
 ```diff
 - Is this useful?
 ```
-
-***
 
 ```diff
 - Anything from Compositions we can cut?
