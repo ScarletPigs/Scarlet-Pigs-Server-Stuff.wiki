@@ -17,6 +17,15 @@ The current recommended modpack for mission makers can be found here:
 
 [Mission maker modpack](https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/main/Modlists/ScarletPigs_MM_220827.html)
 
+## CBA Settings
+Almost all the settings can be overwritten by the mission maker if you need to, but in general try to avoid this unless you mission actually needs it, so the updated server settings are used automatically.
+
+If you notice anything wrong with the settings in-game notify a serverop and they can help you. 
+
+You can find the standard CBA settings for the server here:
+
+[**CBA Settings**](https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/main/Configuration%20Files/CBA_Settings)
+
 ## Unit structure
 
 ### Standard names
