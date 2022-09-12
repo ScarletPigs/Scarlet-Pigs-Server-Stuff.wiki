@@ -110,7 +110,7 @@ If you have a platoon medic consider giving that one more supply and advanced eq
   <summary>KAT Specific</summary>
 
 ```
-4-6 Fast IO (also have the 16g IVs from normal the loadout)
+4-6 Fast IO (also have the 16g IVs from the normal loadout)
 15+ Epinephrine (total)
 10-15 Guedel Tube
 10-15 King LT
