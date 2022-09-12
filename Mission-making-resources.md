@@ -54,11 +54,20 @@ general usage
 10-12 Bandages (Basic)
 4-6 Bandages (Packing)
 1 Epinephrine
-1 Painkillers
+1 Painkillers (found under "all magazines")
 2 Splints
 2-4 Tourniquets
+```
+<details>
+  <summary>KAT Specific</summary>
+
+```
+2 Guedel Tube
 0-1 250ml saline/blood
 ```
+
+</details>
+
 #### Other basic gear (Everyone)
 ```
 Radio: AN/PRC 152 (BLUFOR) / FADAK (REDFOR) / AN/PRC 148 (GREFOR)
@@ -84,7 +93,7 @@ This loadout is designed for a solo medic in a squad, if you have several medics
 
 If you have a platoon medic consider giving that one more supply and advanced equipment compared to the rest.
 ```
-0-1 AED
+0-1 AED/AED-X
 0-4 Fast IO
 6+ 16g IV needle
 50+ Bandages (Elastic)
@@ -97,6 +106,23 @@ If you have a platoon medic consider giving that one more supply and advanced eq
 8-12 Tourniquets
 1 Surgical Kit (this goes into the vest)
 ```
+<details>
+  <summary>KAT Specific</summary>
+
+```
+4-6 Fast IO (also have the 16g IVs from normal the loadout)
+15+ Epinephrine (total)
+10-15 Guedel Tube
+10-15 King LT
+0-1 Accuvac
+1-3 Pulse Oximeter
+0-4 TXA
+10+ Lidocaine (Only if you have AED)
+0-1 Ammonium Carbonate (found under "all magazines")
+0-6 Naloxone
+```
+
+</details>
 
 #### Combat Engineer
 ```
