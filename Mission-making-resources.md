@@ -1,5 +1,3 @@
-[toc]
-
 Here is a collection of useful guides, compositions, loadouts, scripts and everything else mission makers might find interesting.
 If you have any questions the best place to ask is in the mission-maker channel on discord, if you don't have access and would like to make a mission for the unit just ask! We are all happy to help you get going.
 
