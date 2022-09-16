@@ -1,7 +1,1 @@
-[The Scarlet Pigs](Home)
-
-Installation
-Roadmap
-Usage
-Usage: Command line modifiers
-Usage: Init Mode
+# [The Scarlet Pigs](Home)
