@@ -3,8 +3,16 @@
 ## [The Scarlet Pigs](Home)
 <details style="font-size:30px !important;">
 <summary style="font-size:30px !important;">
-<h4><a style="font-size:30px !important;" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Guides">Guides</a></h4></summary></details><details><summary><h4><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources">Mission making resources</a></h4>
-</summary><ul>
+<h3><a style="font-size:30px !important;" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Guides">Guides</a></h4>
+</summary>
+</details>
+<details>
+
+
+<summary>
+<h3><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources">Mission making resources</a></h4>
+</summary>
+<ul>
 <li><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources#mission-making-handbook">Mission making handbook</a></li>
 <li><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources#modpack">Modpack</a></li>
 <li><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources#cba-settings">CBA Settings</a></li>
@@ -13,4 +21,5 @@
 <li><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources#scripts-and-snippets">Scripts and snippets</a></li>
 <li><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources#compositions">Compositions</a></li>
 <li><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources#other-resources">Other resources</a></li>
-</ul></details>
+</ul>
+</details>
