@@ -7,8 +7,6 @@
 </summary>
 </details>
 <details>
-
-
 <summary>
 <h3><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources">Mission making resources</a></h4>
 </summary>
