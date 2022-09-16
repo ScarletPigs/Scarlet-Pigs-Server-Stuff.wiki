@@ -1,3 +1,2 @@
-[The Scarlet Pigs](Home)
-
-[Guides](Guides)
+*[The Scarlet Pigs](Home)
+*[Guides](Guides)
