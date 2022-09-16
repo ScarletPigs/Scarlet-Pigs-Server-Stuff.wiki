@@ -3,7 +3,7 @@
 ## [The Scarlet Pigs](Home)
 <details>
 <summary>
-<a style="font-size:30px;" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Guides">Guides</a>
+<a style="font-size:30px !important;" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Guides">Guides</a>
 </summary>
 </details>
 <details>
