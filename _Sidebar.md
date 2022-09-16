@@ -1,2 +1,2 @@
-## [The Scarlet Pigs](Home)
-## [Guides](Guides)
+[<font size="18">The Scarlet Pigs</font>](Home)
+[Guides](Guides)
