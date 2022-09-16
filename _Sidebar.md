@@ -3,12 +3,12 @@
 ## [The Scarlet Pigs](Home)
 <details>
 <summary>
-<h3><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Guides">Guides</a></h3>
+<a style="font-size:30px;" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Guides">Guides</a>
 </summary>
 </details>
 <details>
 <summary>
-<h3><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources">Mission making resources</a></h3>
+<a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources">Mission making resources</a>
 </summary>
 <ul>
 <li><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources#mission-making-handbook">Mission making handbook</a></li>
