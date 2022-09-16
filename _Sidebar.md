@@ -2,4 +2,9 @@
 
 ## [The Scarlet Pigs](Home)
 ### [Guides](Guides)
+<details>
+<summary>
 ### [Mission Making Resources](Mission-making-resources)
+</summary>
+test
+</details>
