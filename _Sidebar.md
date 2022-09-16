@@ -1,4 +1,5 @@
-Home
+[The Scarlet Pigs](Home)
+
 Installation
 Roadmap
 Usage
