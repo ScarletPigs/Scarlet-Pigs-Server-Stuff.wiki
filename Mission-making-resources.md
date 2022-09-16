@@ -111,15 +111,15 @@ If you have a platoon medic consider giving that one more supply and advanced eq
 
 ```
 4-6 Fast IO (also have the 16g IVs from the normal loadout)
-15+ Epinephrine (total)
-10-15 Guedel Tube
+15++ Epinephrine (total)
+5-10 Guedel Tube
 10-15 King LT
 0-1 Accuvac
 1-3 Pulse Oximeter
 0-4 TXA
 10+ Lidocaine (Only if you have AED)
 0-1 Ammonium Carbonate (found under "all magazines")
-0-6 Naloxone
+0-4 Naloxone
 ```
 
 </details>
