@@ -3,7 +3,7 @@ This as a practical guide for riflemen on how the medical system work and how yo
 
 
 # Your loadout
-First off some basic information about your loadout.
+First off some basic information about your loadout and how you should use it.
 
 ## Tourniquet
 `Usage: "Press a Limb" > "Bandage / Fractures" > "Apply Tourniquet"`
@@ -66,3 +66,7 @@ You should have 2 Guedel Tubes that can be used to remove obstructions from the 
 `Usage: "Press arm" > "Examine Patient" > "Attach Pulse Oximeter" `
 
 The Pulse Oximeter can be used to monitor heart rate and spO2 levels. You will not have one in your loadout but you can use it when trying to revive a medic or when assisting with their patients if they have attached one for you.
+
+# How to revive
+
+todo
