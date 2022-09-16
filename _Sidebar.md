@@ -1,3 +1,3 @@
-![](https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/main/wiki/pig.png)
+<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/main/wiki/pig.png" width="200"/>
 ### [The Scarlet Pigs](Home)
 ### [Guides](Guides)
