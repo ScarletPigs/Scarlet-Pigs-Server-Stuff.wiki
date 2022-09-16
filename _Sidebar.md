@@ -3,7 +3,7 @@
 ## [The Scarlet Pigs](Home)
 <details style="font-size:30px !important;">
 <summary style="font-size:30px !important;">
-<h4 style="padding: 0px; margin: 0px;"><a style="font-size:30px !important;" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Guides">Guides</a></h4></summary></details><details><summary><h4 style="padding: 0px; margin: 0px;"><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources">Mission making resources</a></h4>
+<h4><a style="font-size:30px !important;" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Guides">Guides</a></h4></summary></details><details><summary><h4><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources">Mission making resources</a></h4>
 </summary><ul>
 <li><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources#mission-making-handbook">Mission making handbook</a></li>
 <li><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources#modpack">Modpack</a></li>
