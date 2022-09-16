@@ -1,8 +1,8 @@
 <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/main/wiki/pig.png" width="200" display="block" margin="auto" />
 
 ## [The Scarlet Pigs](Home)
-<details>
-<summary>
+<details style="font-size:30px !important;">
+<summary style="font-size:30px !important;">
 <a style="font-size:30px !important;" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Guides">Guides</a>
 </summary>
 </details>
