@@ -69,4 +69,55 @@ The Pulse Oximeter can be used to monitor heart rate and spO2 levels. You will n
 
 # How to revive
 
-todo
+If (when) your fellow rifleman gets shot and is bleeding out on the ground it is a good idea to stabilize them. But, first of all you should inform the rest of your squad over radio so the medic can get to your position. Then you should only start treatment if it can be done safely, otherwise the squad will soon have two casualties to worry about.
+
+Once the medic is informed and the area is secure you can begin treatment, when the medic arrives they will take over and give you instructions on what to do, if they need your help. But until then you simply follow the steps below.
+
+In this example we will assume you find the following patient:
+<details>
+  <summary> Patient</summary>
+<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/first.png">
+</details>
+
+
+
+## 1. Stop the bleeding
+
+The first thing you do is stop the bleeding, this is extra critical if your are trying to revive your medic and no other medic is nearby to give blood, as it is impossible to get someone up if they have lost more than "some blood".
+
+### Tourniquet
+Start by adding [Tourniquets](#Tourniquet) to all the injured limbs, starting with the most injured one.
+<details>
+  <summary>Tourniquets has been applied</summary>
+<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/tourniquet.png">
+</details>
+
+> You will know which area is the most injured by its color, the more red a area is the more critical the injury.
+
+### Bandage
+Now we bandage the torso and head, in this case we will use the [Packing Bandage](#packing-bandage) since this is both a large injury and there is no medic nearby.
+<details>
+  <summary>Patient is bandaged</summary>
+<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/bandage.png">
+</details>
+
+## 2. Check Airways
+
+After you have stopped the bleeding you need to make sure the patients airways are clear. In this case we do not have a [Pulse Oximeter](pulse-oximeter) available to help us but as long as we keep the airways clear it is not needed.
+
+To check airways `"Press head" > "Airway Management" > "Check Airways"` then look in the lower left for the result.
+<details>
+  <summary>Airways have been checked</summary>
+<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/checkAirways.png">
+</details>
+
+> A patient will die if their spO2 level reach 65, this takes roughly 6 min if the airways are obstructed or occluded.
+
+### Remove Occlusion
+A occlusion is for example blood or vomit that blocks the airways, to remove it you use the "Head turning" action `"Press head" > "Airway Management" > "Head turning"`. You often need to do this action several times to successfully remove the occlusion and there is a risk that the airways get occluded again even if you have previously cleared it, so make sure to re-check the airways every minute or two.
+
+You can see if the removal was successful in the top right message, or by checking the airways again.
+<details>
+  <summary>Occlusion successfully removed</summary>
+<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/occlusion.png">
+</details>
