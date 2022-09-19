@@ -71,7 +71,7 @@ The Pulse Oximeter can be used to monitor heart rate and spO2 levels. You will n
 
 # How to revive - a step by step example
 
-If (when) your fellow rifleman gets shot and is bleeding out on the ground it is a good idea to stabilize them. But, first of all you should inform the rest of your squad over radio so the medic can get to your position. Then you should only start treatment if it can be done safely, otherwise the squad will soon have two casualties to worry about.
+If (when) your fellow rifleman gets shot and is bleeding out on the ground it is a good idea to stabilize them. But, first of all you should **inform your squad over radio** so a medic can get to your position. After that you should **only start treatment if it can be done safely**, otherwise the squad will soon have two casualties to worry about. If you have cover nearby you can move the wounded there if they are in a exposed position, you can use smoke grenades to create concealment while you carry them, but again, do not risk getting shot yourself. If you are taking fire **focus on defeating the enemies first**.
 
 Once the medic is informed and the area is secure you can begin treatment, when the medic arrives they will take over and give you instructions on what to do, if they need your help. But until then you simply follow the steps below.
 
