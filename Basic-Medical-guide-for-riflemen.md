@@ -81,7 +81,8 @@ In this example we will assume you find the following patient:
 <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/first.png">
 </details>
 
-
+**Video showing the treatment of this patient**
+[![video showing the treatment of this patient](https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/first.png)](https://www.youtube.com/watch?v=TYOcWiPC0aQ)
 
 ## 1. Stop the bleeding
 
