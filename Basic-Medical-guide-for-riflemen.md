@@ -67,6 +67,8 @@ You should have 2 Guedel Tubes that can be used to remove obstructions from the 
 
 The Pulse Oximeter can be used to monitor heart rate and spO2 levels. You will not have one in your loadout but you can use it when trying to revive a medic or when assisting with their patients if they have attached one for you.
 
+<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/cf579365cf64c1855a09d735a5db75c34b93065f/wiki/guides/basicMedical/pulse.png">
+
 # How to revive
 
 If (when) your fellow rifleman gets shot and is bleeding out on the ground it is a good idea to stabilize them. But, first of all you should inform the rest of your squad over radio so the medic can get to your position. Then you should only start treatment if it can be done safely, otherwise the squad will soon have two casualties to worry about.
