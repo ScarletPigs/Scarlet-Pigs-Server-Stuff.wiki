@@ -77,7 +77,7 @@ Once the medic is informed and the area is secure you can begin treatment, when 
 
 **In this example we will assume you find the following patient:**
 <details>
-  <summary> Patient</summary>
+  <summary> Example patient</summary>
 <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/first.png">
 </details>
 
