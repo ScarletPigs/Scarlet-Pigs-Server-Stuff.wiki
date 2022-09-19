@@ -9,8 +9,9 @@ Sometimes a mission may require a particular mod or modpack, if that is the case
 
 ### [Sunday OP Modpack with Western Sahara compat](https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/Modlists/Scarletbanner8252022nonCDLC.html)
 
-```
-Click the link and then right click anywhere and choose "Save as.." to download.
-Import the downloaded file to your Arma launcher under "Mods" to automatically subscribe to all the required mods on steam workshop.
-```
+
+> Click the link and then right click anywhere and choose "Save as.." to download.
+> 
+> Import the downloaded file to your Arma launcher under "Mods" to automatically subscribe to all the required mods on steam workshop.
+
 
