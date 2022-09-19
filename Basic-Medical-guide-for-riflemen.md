@@ -69,7 +69,7 @@ The Pulse Oximeter can be used to monitor heart rate and spO2 levels. You will n
 
 <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/cf579365cf64c1855a09d735a5db75c34b93065f/wiki/guides/basicMedical/pulse.png">
 
-# How to revive - A step by step example
+# How to revive - a step by step example
 
 If (when) your fellow rifleman gets shot and is bleeding out on the ground it is a good idea to stabilize them. But, first of all you should inform the rest of your squad over radio so the medic can get to your position. Then you should only start treatment if it can be done safely, otherwise the squad will soon have two casualties to worry about.
 
