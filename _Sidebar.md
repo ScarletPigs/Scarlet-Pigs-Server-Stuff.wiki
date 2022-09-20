@@ -1,9 +1,9 @@
 <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/main/wiki/pig.png" width="200" display="block" margin="auto" />
 
 ## [The Scarlet Pigs](Home)
-<details style="font-size:30px !important;">
-<summary style="font-size:30px !important;">
-<h3><a style="font-size:30px !important;" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Guides">Guides</a></h4>
+<details>
+<summary>
+<h3><a href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Guides">Guides</a></h4>
 </summary>
 <ul>
 <li><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Basic-Medical-guide-for-riflemen">Basic Medical guide for riflemen</a></li>
