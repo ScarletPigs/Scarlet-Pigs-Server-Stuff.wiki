@@ -147,13 +147,15 @@ Once you made sure the airways are clear it is time to check the heart rate `"Pr
 > If you check the heart rate while someone else is performing CPR you will get a false positive.
 
 ### Restore Heart rate
-If the patient does not have a heart rate you need to begin CPR, `"Press torso" > "Advanced Treatments" > "CPR"`. If you are treating your medic or a patient that is about to die due to cardiac arrest you can use your [Epinephrine](#-epinephrine) before you begin CPR as that will significantly increase your chance of success. Keep checking the pulse regularly and keep doing CPR until either a medic takes over or you restore the heart rate. 
+If the patient does not have a heart rate you need to begin CPR, `"Press torso" > "Advanced Treatments" > "CPR"`. If you are treating your medic or a patient that is about to die due to cardiac arrest you can use your [Epinephrine](#-epinephrine) before you begin CPR as that will significantly increase your chance of success. Keep checking the pulse regularly and keep doing CPR until either a medic takes over or you restore the heart rate.
 
 > A patient will die after ~10 min in cardiac arrest, performing constant CPR can increase this time up to twice as long.
 
 If the patient has lost more than "Some Blood" they can't get up without blood from a medic, in this case you should not waste your epinephrine and just perform CPR, unless the cardiac arrest timer is about to run out.
 
+If the patient only lost some blood they will now wake up by themselves as long as you keep their airways clear.
+
 ### While waiting for the medic
-Finally you need to remember to re-check airways and clear them from [occlusions](#remove-occlusion) and bandage any wounds that may re-open, especially if you had to use [Basic bandages](#-basic-bandage-aka-field-dressing). This must be done both during CPR and after you successfully manage to restore heart rate.
+Finally, remember to re-check airways and clear them from [occlusions](#remove-occlusion) and bandage any wounds that may re-open, especially if you had to use [Basic bandages](#-basic-bandage-aka-field-dressing). This must be done both during CPR and after you successfully manage to restore heart rate and wait for them to wake up.
 
 > A patient that has lost a large amount of blood may lose their heart rate again, even if you previously managed to restore it. So re-check the pulse as well while waiting.
