@@ -135,7 +135,7 @@ If you do not have a Guedel Tube you can use the "Hyperextending Head" action, t
 <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/3400a8ec1dc7c013bd9bf37cf5185526821506d4/wiki/guides/basicMedical/obstruction2.png">
 </details>
 
-## 2. Check Heart rate
+## 3. Check Heart rate
 
 Once you made sure the airways are clear it is time to check the heart rate `"Press any part without tourniquet" > "Examine Patient" > "Check Pulse"`.
 
