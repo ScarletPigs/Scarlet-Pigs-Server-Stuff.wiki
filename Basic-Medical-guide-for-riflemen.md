@@ -5,7 +5,7 @@ This as a practical guide for riflemen on how the medical system work and how yo
 # Your loadout
 First off some basic information about your loadout and how you should use it.
 
-## <img src=""> Tourniquet (CAT)
+## <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/f110a2d659963297860ca869e9b93c412e9b39b7/wiki/guides/basicMedical/tourniquet.png"> Tourniquet (CAT)
 `Usage: "Press a Limb" > "Bandage / Fractures" > "Apply Tourniquet"`
 
 A Tourniquet will stop all blood loss from the limb it's applied to, regardless of how many wounds you have.
@@ -81,14 +81,14 @@ Once the medic is informed and the area is secure you can begin treatment, when 
 <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/first.png">
 </details>
 
-### [There is also a video available showing the treatment of this patient.](https://www.youtube.com/watch?v=TYOcWiPC0aQ)
+> **<a href="https://www.youtube.com/watch?v=TYOcWiPC0aQ">There is also a video available showing the treatment of this patient.</a>**
 
 ## 1. Stop the bleeding
 
 The first thing you do is stop the bleeding, this is extra critical if your are trying to revive your medic and no other medic is nearby to give blood, as it is impossible to get someone up if they have lost more than "some blood".
 
 ### Tourniquet
-Start by adding [Tourniquets](#Tourniquet) to all the injured limbs, starting with the most injured one.
+Start by adding [Tourniquets](#-tourniquet-cat) to all the injured limbs, starting with the most injured one.
 <details>
   <summary>Tourniquets has been applied</summary>
 <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/tourniquet.png">
@@ -97,7 +97,7 @@ Start by adding [Tourniquets](#Tourniquet) to all the injured limbs, starting wi
 > You will know which area is the most injured by its color, the more red a area is the more critical the injury.
 
 ### Bandage
-Now we bandage the torso and head, in this case we will use the [Packing Bandage](#packing-bandage) since this is both a large injury and there is no medic nearby.
+Now we bandage the torso and head, in this case we will use the [Packing Bandage](#-packing-bandage) since this is both a large injury and there is no medic nearby.
 <details>
   <summary>Patient is bandaged</summary>
 <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/bandage.png">
@@ -105,9 +105,9 @@ Now we bandage the torso and head, in this case we will use the [Packing Bandage
 
 ## 2. Check Airways
 
-After you have stopped the bleeding you need to make sure the patients airways are clear. In this case we do not have a [Pulse Oximeter](pulse-oximeter) available to help us but as long as we keep the airways clear it is not needed.
+After you have stopped the bleeding you need to make sure the patients airways are clear. In this case we do not have a [Pulse Oximeter](#-pulse-oximeter) available to help monitor the spO2 levels, but as long as we keep the airways clear it is not needed.
 
-To check airways `"Press head" > "Airway Management" > "Check Airways"` then look in the lower left for the result.
+To check airways `"Press head" > "Airway Management" > "Check Airways"` then look in the lower left for the result. If the airways are obstructed or occluded continue with the respective step below, if they like in our example are both obstructed and occluded always clear the occlusion first.
 <details>
   <summary>Airways have been checked</summary>
 <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/checkAirways.png">
@@ -123,3 +123,37 @@ You can see if the removal was successful in the top right message, or by checki
   <summary>Occlusion successfully removed</summary>
 <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/occlusion.png">
 </details>
+
+### Remove Obstruction
+A obstruction can be the patient's tongue or some foreign object that is blocking the airways. The best way to clear the obstruction is by using a [Guedel Tube](#-guedel-tube) `"Press head" > "Airway Management" > "Guedel Tube"` but first make sure you have removed any occlusion otherwise this action will fail. 
+
+As long as the airways are clear this will always be successful, and you should see the text "Guedel Tube" appear to the right if the head is selected.
+
+If you do not have a Guedel Tube you can use the "Hyperextending Head" action, this will not remove the obstruction but it will temporarily ignore it as long as you stay close to the patient. To do this you `"Press head" > "Airway Management" > "Hyperextending Head"`.
+<details>
+  <summary>Obstruction removed with a Guedel Tube</summary>
+<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/3400a8ec1dc7c013bd9bf37cf5185526821506d4/wiki/guides/basicMedical/obstruction2.png">
+</details>
+
+## 2. Check Heart rate
+
+Once you made sure the airways are clear it is time to check the heart rate `"Press any part without tourniquet" > "Examine Patient" > "Check Pulse"`.
+
+<details>
+  <summary>No heart rate found</summary>
+<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/48fcefeca55aac7a85884a48cc81670dee720776/wiki/guides/basicMedical/cpr2.png">
+</details>
+
+> If you check the heart rate while someone else is performing CPR you will get a false positive.
+
+### Restore Heart rate
+If the patient does not have a heart rate you need to begin CPR, `"Press torso" > "Advanced Treatments" > "CPR"`. If you are treating your medic or a patient that is about to die due to cardiac arrest you can use your [Epinephrine](#-epinephrine) before you begin CPR as that will significantly increase your chance of success. Keep checking the pulse regularly and keep doing CPR until either a medic takes over or you restore the heart rate. 
+
+> A patient will die after ~10 min in cardiac arrest, performing constant CPR can increase this time up to twice as long.
+
+If the patient has lost more than "Some Blood" they can't get up without blood from a medic, in this case you should not waste your epinephrine and just perform CPR, unless the cardiac arrest timer is about to run out.
+
+### While waiting for medic
+Finally you need to remember to re-check airways and clear them from [occlusions](#-remove-occlusion) and bandage and wounds that may re-open, especially if you had to use [Basic bandages](#-basic-bandage). This must be done both during CPR and after you successfully manage to restore heart rate.
+
+> A patient that has lost a large amount of blood may lose their heart rate again, even if you previously managed to restore it. So re-check the pulse as well while waiting.
