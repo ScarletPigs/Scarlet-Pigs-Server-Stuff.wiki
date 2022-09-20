@@ -1,11 +1,11 @@
 <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/main/wiki/pig.png" width="200" display="block" margin="auto" />
 
 ## [The Scarlet Pigs](Home)
-<h4>Guides</h4>
+<h3>Guides
 <ul>
 <li><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Medical-guide-for-riflemen">Medical guide for riflemen</a></li>
 </ul>
-
+</h3>
 <details>
 <summary>
 <h3><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Mission-making-resources">Mission making resources</a></h4>
