@@ -2,7 +2,7 @@
 
 ## [The Scarlet Pigs](Home)
 
-<h3><a href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Guides">Guides</a></h4>
+**Guides**
 <ul>
 <li><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Medical-guide-for-riflemen">Medical guide for riflemen</a></li>
 </ul>
