@@ -90,11 +90,11 @@ The first thing you do is stop the bleeding, this is extra critical if your are 
 ### Tourniquet
 Start by adding [Tourniquets](#-tourniquet-cat) to all the injured limbs, starting with the most injured one.
 <details>
-  <summary>Tourniquets has been applied</summary>
+  <summary>Tourniquets have been applied</summary>
 <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/tourniquet.png">
 </details>
 
-> You will know which area is the most injured by its color, the more red a area is the more critical the injury.
+> You will know which area is the most injured by its color, the more red an area is the more critical the injury.
 
 ### Bandage
 Now we bandage the torso and head, in this case we will use the [Packing Bandage](#-packing-bandage) since this is both a large injury and there is no medic nearby.
