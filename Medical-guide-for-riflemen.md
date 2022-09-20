@@ -1,4 +1,4 @@
-This as a practical guide for riflemen on how the medical system work and how you should act in the field. If you want to know the details as to why each step is what it is, feel free to ask in the discord or sign up for medic training.
+This as a practical guide for riflemen on how the medical system works and how you should act in the field. If you want to know the details as to why each step is what it is, feel free to ask in the discord or sign up for medic training.
 
 
 
