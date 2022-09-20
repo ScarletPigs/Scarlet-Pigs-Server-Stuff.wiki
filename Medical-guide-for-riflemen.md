@@ -1,9 +1,12 @@
 This as a practical guide for riflemen on how the medical system works and how you should act in the field. If you want to know the details as to why each step is what it is, feel free to ask in the discord or sign up for medic training.
 
-Table of contents
-[Your loadout](#your-loadout)
-
-
+**TLDR - how to revive**
+<ul>
+<li><a href="#1-stop-the-bleeding">1. Stop bleeding</a></li>
+<li><a href="#2-check-airways">2. Check Airways</a></li>
+<li><a href="#3-check-heart-rate">3. Check Heart rate</a></li>
+<li><a href="#while-waiting-for-the-medic">4. Wait for medic</a></li>
+</ul>
 
 # Your loadout
 First off some basic information about your loadout and how you should use it.
