@@ -1,6 +1,6 @@
 This as a practical guide for riflemen on how the medical system works and how you should act in the field. If you want to know the details as to why each step is what it is, feel free to ask in the discord or sign up for medic training.
 
-**TLDR; [How to revive](#how-to-revive---a-step-by-step-example)**
+**TLDR - [How to revive](#how-to-revive---a-step-by-step-example):**
 <ul>
 <li><a href="#1-stop-the-bleeding">1. Stop bleeding</a></li>
 <li><a href="#2-check-airways">2. Check Airways</a></li>
