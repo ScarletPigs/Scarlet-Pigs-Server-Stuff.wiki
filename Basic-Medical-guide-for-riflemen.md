@@ -154,6 +154,6 @@ If the patient does not have a heart rate you need to begin CPR, `"Press torso" 
 If the patient has lost more than "Some Blood" they can't get up without blood from a medic, in this case you should not waste your epinephrine and just perform CPR, unless the cardiac arrest timer is about to run out.
 
 ### While waiting for the medic
-Finally you need to remember to re-check airways and clear them from [occlusions](#remove-occlusion) and bandage and wounds that may re-open, especially if you had to use [Basic bandages](#-basic-bandage-aka-field-dressing). This must be done both during CPR and after you successfully manage to restore heart rate.
+Finally you need to remember to re-check airways and clear them from [occlusions](#remove-occlusion) and bandage any wounds that may re-open, especially if you had to use [Basic bandages](#-basic-bandage-aka-field-dressing). This must be done both during CPR and after you successfully manage to restore heart rate.
 
 > A patient that has lost a large amount of blood may lose their heart rate again, even if you previously managed to restore it. So re-check the pulse as well while waiting.
