@@ -22,12 +22,12 @@ You will normally have access to Basic Bandages, Packing Bandages and sometimes 
 
 This is your standard bandage, the coverage is not great and it won't last that long once applied. Can be used for small to medium wounds, just make sure to visit a medic to get stitched.
 
-### <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/10203c23f12d87bed9870c2924103e3191cd7869/wiki/guides/basicMedical/packing.png"> Packing Bandage
+### <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/f110a2d659963297860ca869e9b93c412e9b39b7/wiki/guides/basicMedical/packing2.png"> Packing Bandage
 `Usage: "Press injured part" > "Bandage / Fractures" > "Packing Bandage"`
 
 The packing bandage has good coverage and can be used effectively on any wound, they also last for a pretty long time so you should be able to finish the encounter before having to get stitched. Use these on all major wounds or when you won't have time to visit a medic to get stitched.
 
-### <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/168ae68db618db71bda4ea04a14ae3f74e0bf16a/wiki/guides/basicMedical/quickclot.png"> QuickClot
+### <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/f110a2d659963297860ca869e9b93c412e9b39b7/wiki/guides/basicMedical/quickclot2.png"> QuickClot
 `Usage: "Press injured part" > "Bandage / Fractures" > "QuickClot"`
 
 The coverage of the QuickClot is quite poor, but they last for a long time once applied. Use these for small wounds.
