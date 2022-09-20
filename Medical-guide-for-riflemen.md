@@ -1,5 +1,8 @@
 This as a practical guide for riflemen on how the medical system works and how you should act in the field. If you want to know the details as to why each step is what it is, feel free to ask in the discord or sign up for medic training.
 
+Table of contents
+[Your loadout](#your-loadout)
+
 
 
 # Your loadout
@@ -113,7 +116,7 @@ To check airways `"Press head" > "Airway Management" > "Check Airways"` then loo
 <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/checkAirways.png">
 </details>
 
-> A patient will die if their spO2 level reach 65, this takes roughly 6 min if the airways are obstructed or occluded.
+> A patient will die if their spO2 level falls below 65, this takes roughly 6 min if the airways are obstructed or occluded.
 
 ### Remove Occlusion
 A occlusion is for example blood or vomit that blocks the airways, to remove it you use the "Head turning" action `"Press head" > "Airway Management" > "Head turning"`. You often need to do this action several times to successfully remove the occlusion and there is a risk that the airways get occluded again even if you have previously cleared it, so make sure to re-check the airways every minute or two.
