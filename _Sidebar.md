@@ -4,7 +4,7 @@
 
 <h3><a href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Guides">Guides</a></h4>
 <ul>
-<li><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Basic-Medical-guide-for-riflemen">Basic Medical guide for riflemen</a></li>
+<li><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Medical-guide-for-riflemen">Medical guide for riflemen</a></li>
 </ul>
 
 <details>
