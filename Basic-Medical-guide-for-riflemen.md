@@ -5,7 +5,7 @@ This as a practical guide for riflemen on how the medical system work and how yo
 # Your loadout
 First off some basic information about your loadout and how you should use it.
 
-## Tourniquet
+## <img src=""> Tourniquet (CAT)
 `Usage: "Press a Limb" > "Bandage / Fractures" > "Apply Tourniquet"`
 
 A Tourniquet will stop all blood loss from the limb it's applied to, regardless of how many wounds you have.
@@ -17,52 +17,52 @@ Tourniquets will cause you pain while they are on, so don't leave them on unnece
 ## Bandages
 You will normally have access to Basic Bandages, Packing Bandages and sometimes QuickClot, Elastic Bandages are usually reserved for medics.
 
-### Basic Bandage (aka Field Dressing)
+### <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/10203c23f12d87bed9870c2924103e3191cd7869/wiki/guides/basicMedical/basicBandage.png"> Basic Bandage (aka Field Dressing)
 `Usage: "Press injured part" > "Bandage / Fractures" > "Field Dressing"`
 
 This is your standard bandage, the coverage is not great and it won't last that long once applied. Can be used for small to medium wounds, just make sure to visit a medic to get stitched.
 
-### Packing Bandage
+### <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/10203c23f12d87bed9870c2924103e3191cd7869/wiki/guides/basicMedical/packing.png"> Packing Bandage
 `Usage: "Press injured part" > "Bandage / Fractures" > "Packing Bandage"`
 
 The packing bandage has good coverage and can be used effectively on any wound, they also last for a pretty long time so you should be able to finish the encounter before having to get stitched. Use these on all major wounds or when you won't have time to visit a medic to get stitched.
 
-### QuickClot
+### <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/168ae68db618db71bda4ea04a14ae3f74e0bf16a/wiki/guides/basicMedical/quickclot.png"> QuickClot
 `Usage: "Press injured part" > "Bandage / Fractures" > "QuickClot"`
 
 The coverage of the QuickClot is quite poor, but they last for a long time once applied. Use these for small wounds.
 
-### Elastic Bandages
+### <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/10203c23f12d87bed9870c2924103e3191cd7869/wiki/guides/basicMedical/elastic.png"> Elastic Bandages
 `Usage: "Press injured part" > "Bandage / Fractures" > "Elastic Bandage"`
 
 Usually reserved for medics, but should the medic go down you may see these in the list when treating them. They have the best coverage of all bandages but they only last for a short while. Use them if the medic is in a critical condition and a 2nd medic is nearby, otherwise use Packing instead.
 
-## Splint
+## <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/10203c23f12d87bed9870c2924103e3191cd7869/wiki/guides/basicMedical/splint.png"> Splint
 `Usage: "Press fractured limb" > "Bandage / Fractures" > "Apply Splint"`
 
 You should always have 2 splints in your loadout, these can be used to completely heal any fracture you have. Normally you should visit a medic and have them heal your fractures, as they have a larger supply of splints. These are primarily meant as a backup so you can heal your legs and run normally if they should break while you are far away from a medic.
 
-## Painkillers
+## <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/022f1df0e94a5868c3b70f2874547384dd15e239/wiki/guides/basicMedical/painkillers.png"> Painkillers
 `Usage: "Press head" > "Medication" > "Take Painkillers"`
 
 If you are in pain you should take some painkillers, they take some time to reach full effect but they don't have the drawbacks of morphine.
 
-## Morphine
+## <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/022f1df0e94a5868c3b70f2874547384dd15e239/wiki/guides/basicMedical/morphine.png"> Morphine
 `Usage: "Press limb"(without tourniquet!) > "Medication" > "Inject Morphine"`
 
 Your loadout will generally not contain any morphine, but if it does use it sparingly and always asks or at least inform your medic that you have done so. Morphine is very effective at removing severe pain but it will also lower your heart rate, 4 injections over 30 min will kill you unless a medic intervenes and before that you may drop unconscious due to low heart rate.
 
-## Epinephrine
+## <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/022f1df0e94a5868c3b70f2874547384dd15e239/wiki/guides/basicMedical/epi.png"> Epinephrine
 `Usage: "Press limb"(without tourniquet!) > "Medication" > "Inject Epinephrine" `
 
 Used to raise heart rate and increase CPR success chance. You will normally have 1 epinephrine in your loadout so you can revive your medic if needed.
 
-## Guedel Tube
+## <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/022f1df0e94a5868c3b70f2874547384dd15e239/wiki/guides/basicMedical/guedel.png"> Guedel Tube
 `Usage: "Press head" > "Airway Management" > "Guedel Tube"`
 
 You should have 2 Guedel Tubes that can be used to remove obstructions from the airways.
 
-## Pulse Oximeter
+## <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/40a7448b960c623a26f5b5bff1553c6d2f57a859/wiki/guides/basicMedical/oximeter.png"> Pulse Oximeter
 `Usage: "Press arm" > "Examine Patient" > "Attach Pulse Oximeter" `
 
 The Pulse Oximeter can be used to monitor heart rate and spO2 levels. You will not have one in your loadout but you can use it when trying to revive a medic or when assisting with their patients if they have attached one for you.
