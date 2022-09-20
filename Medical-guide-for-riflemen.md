@@ -118,7 +118,7 @@ To check airways `"Press head" > "Airway Management" > "Check Airways"` then loo
 
 > A patient will die if their spO2 level falls below 65, this takes roughly 6 min if the airways are obstructed or occluded.
 
-### Remove Occlusion
+### Remove the Occlusion
 A occlusion is for example blood or vomit that blocks the airways, to remove it you use the "Head turning" action `"Press head" > "Airway Management" > "Head turning"`. You often need to do this action several times to successfully remove the occlusion and there is a risk that the airways get occluded again even if you have previously cleared it, so make sure to re-check the airways every minute or two.
 
 You can see if the removal was successful in the top right message, or by checking the airways again.
@@ -127,7 +127,7 @@ You can see if the removal was successful in the top right message, or by checki
 <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/occlusion.png">
 </details>
 
-### Remove Obstruction
+### Remove the Obstruction
 A obstruction can be the patient's tongue or some foreign object that is blocking the airways. The best way to clear the obstruction is by using a [Guedel Tube](#-guedel-tube) `"Press head" > "Airway Management" > "Guedel Tube"` but first make sure you have removed any occlusion otherwise this action will fail. 
 
 As long as the airways are clear this will always be successful, and you should see the text "Guedel Tube" appear to the right if the head is selected.
