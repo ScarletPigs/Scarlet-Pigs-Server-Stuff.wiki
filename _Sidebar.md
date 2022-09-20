@@ -1,7 +1,7 @@
 <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/main/wiki/pig.png" width="200" display="block" margin="auto" />
 
 ## [The Scarlet Pigs](Home)
-<h3>Guides
+<h3>**Guides**
 <ul>
 <li><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Medical-guide-for-riflemen">Medical guide for riflemen</a></li>
 </ul>
