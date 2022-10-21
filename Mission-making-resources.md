@@ -230,7 +230,11 @@ A interactive keypad that can be used if you want the players to enter a code fo
 [Download sample mission](https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/raw/main/Mission%20Making%20Resources/KeypadTest.Stratis.zip)
 
 <details>
-  <summary>Instructions</summary>
+  <summary>Preview and instructions</summary>
+
+<img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/Mission%20Making%20Resources/keypad.png" height="500">
+
+&nbsp;
 
 Put the folder "FLO_Keypad" in your mission root and add `#include "FLO_Keypad\init.hpp"` to your description.ext file.
 
