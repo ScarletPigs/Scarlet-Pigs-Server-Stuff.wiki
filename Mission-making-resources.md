@@ -224,8 +224,34 @@ A small script to help handle resupply for when it is controlled by players.
 
 ***
 
+### Keypad
+A interactive keypad that can be used if you want the players to enter a code for whatever reason.
+
+[Download and sample mission](https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/raw/main/Mission%20Making%20Resources/KeypadTest.Stratis.zip)
+
+<details>
+  <summary>Instructions</summary>
+
+Put the folder "FLO_Keypad" in your mission root and add `#include "FLO_Keypad\init.hpp"` to your description.ext file.
+
+to add a keypad to a object put the following in it's init field and modify it according you your needs. (without the //comments)
+
+**The sample mission contains 3 different setups and a small example on how to unlock a door**
+```sqf
+[this,    //the object to add the keypad to.
+"123456", //the correct password
+"<t color='#00FF00'>Open keypad</t>", //the title of the action.
+"Locked", //the default text that shows up in the keypad.
+["Unlocked!", "mySuccessScript.sqf", [args], //array containing the text that shows up when correct code is entered, script name or {code} block, and potential arguments
+["Jammed", {hint "failed!"}, [], nrOfTries] //(Optional). Same as above but triggers when incorrect code is entered. if the "jammed" text is used the terminal will lock permanently after nrOfTries amount of fails. if nrOfTries is -1 or missing you have unlimited tries and while the jammed text is empty the fail trigger is repeatable.
+] spawn FLO_fnc_initKeypad;
+```
+</details>
+
+***
+
 ### Name a Modpack
-To give a modpack you make a preset name add this to the .htmlnext to the other meta tags.
+To give a modpack you make a preset name add this to the .html next to the other meta tags.
 ```html
 <meta name="arma:PresetName" content="preset name" />
 ```
