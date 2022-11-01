@@ -15,7 +15,7 @@ Some things regarding QA and loadouts might be slightly outdated.
 ## Modpack
 The current recommended modpack for mission makers can be found here:
 
-[Mission maker modpack](https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/main/Modlists/ScarletPigs_MM_220827.html)
+[Mission maker modpack](https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/main/Modlists/ScarletBanner8252022MISSIONMAKER.html)
 
 ## CBA Settings
 Almost all the settings can be overwritten by the mission maker if you need to, but in general try to avoid this unless you mission actually needs it, so the updated server settings are used automatically.
