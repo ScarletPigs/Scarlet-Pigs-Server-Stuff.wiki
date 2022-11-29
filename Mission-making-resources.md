@@ -223,6 +223,7 @@ A small script to help handle resupply for when it is controlled by players.
 [Instructions and download link](https://docs.google.com/document/d/1tj0p2Fa1FmIzTCCcbb0EwKMRtWLleTzpBWLAgNwSg2k)
 <details>
 <summary>Example of a Medical supply box for this script.</summary>
+
 ```
 //Medical box content
 ["ACE_fieldDressing", 20], 
