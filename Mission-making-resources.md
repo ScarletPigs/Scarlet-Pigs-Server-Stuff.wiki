@@ -245,7 +245,7 @@ Example of a Medical supply box for this script.
 				["kat_naloxone", 20], 
 				["kat_TXA", 10], 
 				["kat_lidocaine", 20], 
-				["kat_Pulseoximeter", 10]`
+				["kat_Pulseoximeter", 10]```
 ***
 
 ### Keypad
