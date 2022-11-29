@@ -221,31 +221,34 @@ _newUnit] call TFAR_fnc_addEventHandler;
 A small script to help handle resupply for when it is controlled by players.
 
 [Instructions and download link](https://docs.google.com/document/d/1tj0p2Fa1FmIzTCCcbb0EwKMRtWLleTzpBWLAgNwSg2k)
-
-Example of a Medical supply box for this script.
-```//Medical box content
-				["ACE_fieldDressing", 20], 
-				["ACE_packingBandage", 20], 
-				["ACE_elasticBandage", 50], 
-				["ACE_tourniquet", 12], 
-				["ACE_splint", 12], 
-				["ACE_morphine", 10], 
-				["ACE_epinephrine", 30], 
-				["ACE_bloodIV", 10], 
-				["ACE_bloodIV_1000", 10], 
-				["kat_IV_16", 30], 
-				["kat_guedel", 10], 
-				["kat_IV_16", 10],   
-				["kat_larynx", 20], 
-				["kat_guedel", 20], 
-				["kat_accuvac", 10], 
-				["kat_X_AED", 4], 
-				["kat_CarbonateItem", 20], 
-				["kat_IO_FAST", 12], 
-				["kat_naloxone", 20], 
-				["kat_TXA", 10], 
-				["kat_lidocaine", 20], 
-				["kat_Pulseoximeter", 10]```
+<details>
+<summary>Example of a Medical supply box for this script.</summary>
+```
+//Medical box content
+["ACE_fieldDressing", 20], 
+["ACE_packingBandage", 20], 
+["ACE_elasticBandage", 50], 
+["ACE_tourniquet", 12], 
+["ACE_splint", 12], 
+["ACE_morphine", 10], 
+["ACE_epinephrine", 30], 
+["ACE_bloodIV", 10], 
+["ACE_bloodIV_1000", 10], 
+["kat_IV_16", 30], 
+["kat_guedel", 10], 
+["kat_IV_16", 10],   
+["kat_larynx", 20], 
+["kat_guedel", 20], 
+["kat_accuvac", 10], 
+["kat_X_AED", 4], 
+["kat_CarbonateItem", 20], 
+["kat_IO_FAST", 12], 
+["kat_naloxone", 20], 
+["kat_TXA", 10], 
+["kat_lidocaine", 20], 
+["kat_Pulseoximeter", 10]
+```
+</details>
 ***
 
 ### Keypad
