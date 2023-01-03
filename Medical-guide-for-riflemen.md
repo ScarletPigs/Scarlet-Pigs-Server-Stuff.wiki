@@ -95,9 +95,6 @@ The first thing you do is stop the bleeding, this is extra critical if your are 
 
 ### Tourniquet
 Start by adding [Tourniquets](#-tourniquet-cat) to all the injured limbs, starting with the most injured one.
-<details>
-  <summary>Tourniquets have been applied</summary>
-<img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/tourniquet.png">
 </details>
 
 > You will know which area is the most injured by its color, the more red an area is the more critical the injury.
