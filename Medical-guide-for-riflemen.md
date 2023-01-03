@@ -58,7 +58,7 @@ If you are in pain you should take some painkillers, they take some time to reac
 
 Your loadout will generally not contain any morphine, but if it does use it sparingly and always asks or at least inform your medic that you have done so. Morphine is very effective at removing severe pain but it will also lower your heart rate, 4 injections over 30 min will kill you unless a medic intervenes and before that you may drop unconscious due to low heart rate.
 
-## <img src="https://raw.github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/wiki/guides/basicMedical/epi.png"> Epinephrine
+## <img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/epi.png"> Epinephrine
 `Usage: "Press limb"(without tourniquet!) > "Medication" > "Inject Epinephrine" `
 
 Used to raise heart rate and increase CPR success chance. You will normally have 1 epinephrine in your loadout so you can revive your medic if needed.
