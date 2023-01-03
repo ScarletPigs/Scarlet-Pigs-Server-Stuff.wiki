@@ -11,7 +11,7 @@ This as a practical guide for riflemen on how the medical system works and how y
 # Your loadout
 First off some basic information about your loadout and how you should use it.
 
-## <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/f110a2d659963297860ca869e9b93c412e9b39b7/wiki/guides/basicMedical/tourniquet.png"> Tourniquet (CAT)
+## <img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/tourniquet.png"> Tourniquet (CAT)
 `Usage: "Press a Limb" > "Bandage / Fractures" > "Apply Tourniquet"`
 
 A Tourniquet will stop all blood loss from the limb it's applied to, regardless of how many wounds you have.
@@ -23,37 +23,37 @@ Tourniquets will cause you pain while they are on, so don't leave them on unnece
 ## Bandages
 You will normally have access to Basic Bandages, Packing Bandages and sometimes QuickClot, Elastic Bandages are usually reserved for medics.
 
-### <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/10203c23f12d87bed9870c2924103e3191cd7869/wiki/guides/basicMedical/basicBandage.png"> Basic Bandage (aka Field Dressing)
+### <img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/basicBandage.png"> Basic Bandage (aka Field Dressing)
 `Usage: "Press injured part" > "Bandage / Fractures" > "Field Dressing"`
 
 This is your standard bandage, the coverage is not great and it won't last that long once applied. Can be used for small to medium wounds, just make sure to visit a medic to get stitched.
 
-### <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/f110a2d659963297860ca869e9b93c412e9b39b7/wiki/guides/basicMedical/packing2.png"> Packing Bandage
+### <img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/packing2.png"> Packing Bandage
 `Usage: "Press injured part" > "Bandage / Fractures" > "Packing Bandage"`
 
 The packing bandage has good coverage and can be used effectively on any wound, they also last for a pretty long time so you should be able to finish the encounter before having to get stitched. Use these on all major wounds or when you won't have time to visit a medic to get stitched.
 
-### <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/f110a2d659963297860ca869e9b93c412e9b39b7/wiki/guides/basicMedical/quickclot2.png"> QuickClot
+### <img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/quickclot2.png"> QuickClot
 `Usage: "Press injured part" > "Bandage / Fractures" > "QuickClot"`
 
 The coverage of the QuickClot is quite poor, but they last for a long time once applied. Use these for small wounds.
 
-### <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/10203c23f12d87bed9870c2924103e3191cd7869/wiki/guides/basicMedical/elastic.png"> Elastic Bandages
+### <img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/elastic.png"> Elastic Bandages
 `Usage: "Press injured part" > "Bandage / Fractures" > "Elastic Bandage"`
 
 Usually reserved for medics, but should the medic go down you may see these in the list when treating them. They have the best coverage of all bandages but they only last for a short while. Use them if the medic is in a critical condition and a 2nd medic is nearby, otherwise use Packing instead.
 
-## <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/10203c23f12d87bed9870c2924103e3191cd7869/wiki/guides/basicMedical/splint.png"> Splint
+## <img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/splint.png"> Splint
 `Usage: "Press fractured limb" > "Bandage / Fractures" > "Apply Splint"`
 
 You should always have 2 splints in your loadout, these can be used to completely heal any fracture you have. Normally you should visit a medic and have them heal your fractures, as they have a larger supply of splints. These are primarily meant as a backup so you can heal your legs and run normally if they should break while you are far away from a medic.
 
-## <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/022f1df0e94a5868c3b70f2874547384dd15e239/wiki/guides/basicMedical/painkillers.png"> Painkillers
+## <img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/painkillers.png"> Painkillers
 `Usage: "Press head" > "Medication" > "Take Painkillers"`
 
 If you are in pain you should take some painkillers, they take some time to reach full effect but they don't have the drawbacks of morphine.
 
-## <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/022f1df0e94a5868c3b70f2874547384dd15e239/wiki/guides/basicMedical/morphine.png"> Morphine
+## <img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/morphine.png"> Morphine
 `Usage: "Press limb"(without tourniquet!) > "Medication" > "Inject Morphine"`
 
 Your loadout will generally not contain any morphine, but if it does use it sparingly and always asks or at least inform your medic that you have done so. Morphine is very effective at removing severe pain but it will also lower your heart rate, 4 injections over 30 min will kill you unless a medic intervenes and before that you may drop unconscious due to low heart rate.
@@ -63,17 +63,17 @@ Your loadout will generally not contain any morphine, but if it does use it spar
 
 Used to raise heart rate and increase CPR success chance. You will normally have 1 epinephrine in your loadout so you can revive your medic if needed.
 
-## <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/022f1df0e94a5868c3b70f2874547384dd15e239/wiki/guides/basicMedical/guedel.png"> Guedel Tube
+## <img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/guedel.png"> Guedel Tube
 `Usage: "Press head" > "Airway Management" > "Guedel Tube"`
 
 You should have 2 Guedel Tubes that can be used to remove obstructions from the airways.
 
-## <img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/40a7448b960c623a26f5b5bff1553c6d2f57a859/wiki/guides/basicMedical/oximeter.png"> Pulse Oximeter
+## <img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/oximeter.png"> Pulse Oximeter
 `Usage: "Press arm" > "Examine Patient" > "Attach Pulse Oximeter" `
 
 The Pulse Oximeter can be used to monitor heart rate and spO2 levels. You will not have one in your loadout but you can use it when trying to revive a medic or when assisting with their patients if they have attached one for you.
 
-<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/cf579365cf64c1855a09d735a5db75c34b93065f/wiki/guides/basicMedical/pulse.png">
+<img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/pulse.png">
 
 # How to revive - a step by step example
 
@@ -84,7 +84,7 @@ Once the medic is informed and the area is secure you can begin treatment, when 
 **In this example we will assume you find the following patient:**
 <details>
   <summary> Example patient</summary>
-<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/first.png">
+<img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/first.png">
 </details>
 
 > **<a href="https://www.youtube.com/watch?v=TYOcWiPC0aQ">There is also a video available showing the treatment of this patient.</a>**
@@ -97,7 +97,7 @@ The first thing you do is stop the bleeding, this is extra critical if your are 
 Start by adding [Tourniquets](#-tourniquet-cat) to all the injured limbs, starting with the most injured one.
 <details>
   <summary>Tourniquets have been applied</summary>
-<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/tourniquet.png">
+<img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/tourniquet.png">
 </details>
 
 > You will know which area is the most injured by its color, the more red an area is the more critical the injury.
@@ -106,7 +106,7 @@ Start by adding [Tourniquets](#-tourniquet-cat) to all the injured limbs, starti
 Now we bandage the torso and head, in this case we will use the [Packing Bandage](#-packing-bandage) since this is both a large injury and there is no medic nearby.
 <details>
   <summary>Patient is bandaged</summary>
-<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/bandage.png">
+<img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/bandage.png">
 </details>
 
 ## 2. Check Airways
@@ -116,7 +116,7 @@ After you have stopped the bleeding you need to make sure the patients airways a
 To check airways `"Press head" > "Airway Management" > "Check Airways"` then look in the lower left for the result. If the airways are obstructed or occluded continue with the respective step below, if they like in our example are both obstructed and occluded always clear the occlusion first.
 <details>
   <summary>Airways have been checked</summary>
-<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/checkAirways.png">
+<img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/checkAirways.png">
 </details>
 
 > A patient will die if their spO2 level falls below 65, this takes roughly 6 min if the airways are obstructed or occluded.
@@ -127,7 +127,7 @@ A occlusion is for example blood or vomit that blocks the airways, to remove it 
 You can see if the removal was successful in the top right message, or by checking the airways again.
 <details>
   <summary>Occlusion successfully removed</summary>
-<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/be4cb5fa091ba96a97b48e36f7da55a7de9f8ec7/wiki/guides/basicMedical/occlusion.png">
+<img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/occlusion.png">
 </details>
 
 ### Remove the Obstruction
@@ -138,7 +138,7 @@ As long as the airways are clear this will always be successful, and you should 
 If you do not have a Guedel Tube you can use the "Hyperextending Head" action, this will not remove the obstruction but it will temporarily ignore it as long as you stay close to the patient. To do this you `"Press head" > "Airway Management" > "Hyperextending Head"`.
 <details>
   <summary>Obstruction removed with a Guedel Tube</summary>
-<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/3400a8ec1dc7c013bd9bf37cf5185526821506d4/wiki/guides/basicMedical/obstruction2.png">
+<img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/obstruction2.png">
 </details>
 
 ## 3. Check Heart rate
@@ -147,7 +147,7 @@ Once you made sure the airways are clear it is time to check the heart rate `"Pr
 
 <details>
   <summary>No heart rate found</summary>
-<img src="https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/48fcefeca55aac7a85884a48cc81670dee720776/wiki/guides/basicMedical/cpr2.png">
+<img src="https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/wiki/guides/basicMedical/cpr2.png">
 </details>
 
 > If you check the heart rate while someone else is performing CPR you will get a false positive.
