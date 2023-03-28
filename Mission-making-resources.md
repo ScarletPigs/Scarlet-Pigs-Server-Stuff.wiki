@@ -402,6 +402,8 @@ https://community.bistudio.com/wiki/BIS_fnc_spawnVehicle
 ***
 
 ### Various scripts
+[Script to make footsteps permanent](https://gist.github.com/BaerMitUmlaut/9e52bc41b44d531fb0ae95fd5e49fe33)
+
 [A github with various scripts](https://github.com/specop0/arma_scripts)
 ```diff
 - Is this useful?
