@@ -29,7 +29,7 @@ The current recommended modpack for mission makers can be found here:
 
 **4. You may not alter a standard modpack except to remove mods that conflict** with what you are otherwise adding, according to the above rules. This rule will be enforced with common sense. If you have questions or are concerned, talk to a Unit Organizer.
 
-**5. In the event you're using the SOG PF CDLC** you must include the mule somewhere within the mission as an easter egg. 
+**5. In the event you're using the SOG PF CDLC** you must include the mule somewhere within the mission as an easter egg. How you do this is entirely up to you. Have fun with it! 
 
 **Regarding Campaigns**
 
