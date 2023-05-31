@@ -27,7 +27,9 @@ The current recommended modpack for mission makers can be found here:
 
 **3. 60 GB limit for standard modpacks has  removed.** Going forward, these modpacks may total more than 60gb, within reason. Process for adding mods to the modpacks are the same (Discussion and majority vote by MMs during the regular Modpack revisions)
 
-**4. You may not alter a standard modpack except to remove mods that conflict** with what you are otherwise adding, according to the above rules. This rule will be enforced with common sense. If you have questions or are concerned, talk to a Unit Organizer. 
+**4. You may not alter a standard modpack except to remove mods that conflict** with what you are otherwise adding, according to the above rules. This rule will be enforced with common sense. If you have questions or are concerned, talk to a Unit Organizer.
+
+**5. In the event you're using the SOG PF CDLC** you must include the mule somewhere within the mission as an easter egg. 
 
 **Regarding Campaigns**
 
