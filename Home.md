@@ -1,6 +1,7 @@
 # Welcome to the Scarlet Pigs wiki!
 
-### The Sunday OP Modpack
+### Sunday OP Modpack
+
 Our modpack require the western sahara CDLC, if you do not own this you also need to download the compat mod below in addition to the regular modpack.
 
 Sometimes a mission may require a particular mod or modpack, if that is the case it will be clearly communicated in the OP-announcement. If not we use the one below.
