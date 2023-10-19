@@ -15,7 +15,7 @@ Some things regarding QA and loadouts might be slightly outdated.
 ## Modpack
 The current recommended modpack for mission makers can be found here:
 
-[Mission maker modpack](https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/main/Modlists/SP_SundayOP.html)
+[Mission maker modpack](https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/blob/main/Modlists/SP_MissionMaker.html)
 
 ### Rules regarding custom Modpacks
 <details>
