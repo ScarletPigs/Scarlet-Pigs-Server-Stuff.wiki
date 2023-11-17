@@ -6,7 +6,7 @@ Our modpack require the western sahara CDLC, if you do not own this you also nee
 
 Sometimes a mission may require a particular mod or modpack, if that is the case it will be clearly communicated in the OP-announcement. If not we use the one below.
 
-### [Sunday OP Modpack](https://raw.githubusercontent.com/MacbainSP/Scarlet-Pigs-Server-Stuff/main/Modlists/SP_SundayOP.html)
+### [Sunday OP Modpack](https://github.com/ScarletPigs/Scarlet-Pigs-Server-Stuff/releases/download/Sunday_OP/SP_SundayOP.html)
 
 ### [Western Sahara compat](https://steamcommunity.com/sharedfiles/filedetails/?id=2636962953)
 
