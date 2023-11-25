@@ -445,6 +445,8 @@ https://community.bistudio.com/wiki/BIS_fnc_spawnVehicle
 ## Compositions
 [Premade Loadouts](https://docs.google.com/spreadsheets/d/1wxcHPK7jVG2F73Z3j5XtEGx6GHoC0pOswD8sOj9GGEA)
 
+[Example Loadouts Vanilla](https://steamcommunity.com/sharedfiles/filedetails/?id=3084424997)
+
 [Scarlet Pigs' ARMA 3 Kit Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=2390153719)
 
 [ScarletPigs_OPFOR_Militia](https://steamcommunity.com/sharedfiles/filedetails/?id=2362202278)
