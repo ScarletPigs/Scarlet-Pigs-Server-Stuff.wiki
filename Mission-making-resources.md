@@ -463,7 +463,6 @@ https://community.bistudio.com/wiki/BIS_fnc_spawnVehicle
 
 [ScarletPigs_OPFOR_Knockoff_PLA_SOF](https://steamcommunity.com/sharedfiles/filedetails/?id=2448331142)
 
-[ScarletPigs Orbat Creator](http://scarletpigs.com/build-a-role-sheet)
 
 ## Other resources
 Stuff that don't fit in the other categories.
@@ -482,6 +481,7 @@ Stuff that don't fit in the other categories.
 
 [Zeus Mission Generator](http://zeusmissiongen.com/#)
 
+[ScarletPigs Orbat Creator](http://scarletpigs.com/build-a-role-sheet)
 
 
 
