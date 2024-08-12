@@ -462,6 +462,7 @@ https://community.bistudio.com/wiki/BIS_fnc_spawnVehicle
 [ScarletPigs_OPFOR_Knockoff_PLA](https://steamcommunity.com/sharedfiles/filedetails/?id=2447720390)
 
 [ScarletPigs_OPFOR_Knockoff_PLA_SOF](https://steamcommunity.com/sharedfiles/filedetails/?id=2448331142)
+
 [ScarletPigs Orbat Creator](http://scarletpigs.com/build-a-role-sheet)
 
 ## Other resources
