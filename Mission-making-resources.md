@@ -52,8 +52,9 @@ A campaign modpack must be no larger than 60gb, no exceptions, and an effort sho
 
 The following mods are free to use and does not count towards the 2Gb limit.
 
-[Jbad](https://steamcommunity.com/workshop/filedetails/?id=520618345) Dependency for Terrains
-[RHSTERRACORE](https://steamcommunity.com/sharedfiles/filedetails/?id=2288691268) Dependency for Terrains
+> [Jbad](https://steamcommunity.com/workshop/filedetails/?id=520618345) Dependency for Terrains
+
+> [RHSTERRACORE](https://steamcommunity.com/sharedfiles/filedetails/?id=2288691268) Dependency for Terrains
 
 </details>
 
