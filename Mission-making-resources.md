@@ -325,6 +325,12 @@ to add a keypad to a object put the following in its init field and modify it ac
 
 ***
 
+### Ambient artillery
+A script to spawn ambient artillery around the players, see the included readme for usage and options.
+[Download](https://github.com/MacbainSP/Scarlet-Pigs-Server-Stuff/raw/main/Mission%20Making%20Resources/FLO_ambientArty.zip)
+
+***
+
 ### Name a Modpack
 To give a modpack you make a preset name add this to the .html next to the other meta tags.
 ```html
