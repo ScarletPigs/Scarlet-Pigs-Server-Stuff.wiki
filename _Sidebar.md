@@ -4,6 +4,7 @@
 <h3>Guides
 <ul>
 <li><a class="text-bold" href="/MacbainSP/Scarlet-Pigs-Server-Stuff/wiki/Medical-guide-for-riflemen">Medical guide for riflemen</a></li>
+<li><a class="text-bold" href="https://github.com/ScarletPigs/Scarlet-Pigs-Server-Stuff/wiki/Server-OP-Guide">"Server OPs Guide</a></li>
 </ul>
 </h3>
 <details>
